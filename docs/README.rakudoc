@@ -1,0 +1,29 @@
+=begin pod
+
+=head1 NAME
+
+B<Red::Migrations> - blah blah blah
+
+=head1 SYNOPSIS
+
+=begin code :lang<raku>
+
+use Red::Migrations;
+
+=end code
+
+=head1 DESCRIPTION
+
+B<Red::Migrations> is ...
+
+=head1 AUTHOR
+
+Arun Vickram <arunvickram@proton.me>
+
+=head1 COPYRIGHT AND LICENSE
+
+© 2025 Arun Vickram
+
+This library is free software; you may redistribute it or modify it under the Artistic License 2.0.
+
+=end pod
